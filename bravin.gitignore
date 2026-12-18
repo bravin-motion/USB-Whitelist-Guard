@@ -1,0 +1,14 @@
+
+build/
+dist/
+Output/
+*.spec
+
+config.dat
+teachers.txt
+_Quarantine/
+Vault/
+Tools/
+
+__pycache__/
+*.pyc
